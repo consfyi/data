@@ -736,5 +736,14 @@
     "reason": "convention tickets stay on sale until December 25, per furvester.org/attending/registration",
     "by": "sparkyfen",
     "at": "2026-11-28T10:16:07Z"
+  },
+  {
+    "event_id": "further-confusion-2027",
+    "category": "hotel",
+    "kind": "closes",
+    "date": "2026-11-02",
+    "reason": "November 2 closed suite applications, not the hotel block",
+    "by": "sparkyfen",
+    "at": "2026-12-01T07:16:12Z"
   }
 ]

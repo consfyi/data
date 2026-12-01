@@ -745,5 +745,14 @@
     "reason": "November 2 closed suite applications, not the hotel block",
     "by": "sparkyfen",
     "at": "2026-12-01T07:16:12Z"
+  },
+  {
+    "event_id": "anthroexpo-2027",
+    "category": "registration",
+    "kind": "closes",
+    "date": "2026-11-30",
+    "reason": "the source post was deleted, so the date can't be checked",
+    "by": "sparkyfen",
+    "at": "2026-12-01T07:16:15Z"
   }
 ]

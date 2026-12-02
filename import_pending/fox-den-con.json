@@ -1,0 +1,22 @@
+{
+  "name": "Fox Den Con",
+  "events": [
+    {
+      "id": "fox-den-con-2027",
+      "name": "Fox Den Con 2027",
+      "url": "https://furrycons.com/event/29312/fox-den-con-2027",
+      "startDate": "2027-02-19",
+      "endDate": "2027-02-21",
+      "venue": "DoubleTree by Hilton Hotel Denver",
+      "address": "3203 Quebec St, Denver, CO 80207, EE. UU.",
+      "locale": "en-US",
+      "latLng": [
+        39.7629192,
+        -104.9043918
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    }
+  ]
+}

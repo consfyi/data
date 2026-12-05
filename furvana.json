@@ -17,7 +17,17 @@
       "latLng": [
         47.0074167,
         -124.1613653
-      ]
+      ],
+      "keyDates": {
+        "registration": {
+          "opens": {
+            "date": "2026-12-01",
+            "source": "https://bsky.app/profile/did:plc:sdbhssde3hgqdezn4duufvhc/post/3n3n6tiwguk2t",
+            "asOf": "2026-12-01T21:27:52.626Z",
+            "confidence": 1
+          }
+        }
+      }
     },
     {
       "id": "furvana-2025",

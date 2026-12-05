@@ -44,6 +44,14 @@
             "confidence": 0.9
           }
         },
+        "performances": {
+          "closes": {
+            "date": "2026-12-15",
+            "source": "https://bsky.app/profile/did:plc:c7h3662ycf6ysztaz6hnyqc4/post/3n3mrl7t22b27",
+            "asOf": "2026-12-01T17:30:35.948Z",
+            "confidence": 0.9
+          }
+        },
         "djs": {
           "opens": {
             "date": "2026-09-10",

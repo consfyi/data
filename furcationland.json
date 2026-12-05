@@ -35,6 +35,34 @@
             "confidence": 0.9
           }
         },
+        "panels": {
+          "opens": {
+            "date": "2026-12-04",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n3uou3nfvp2e",
+            "asOf": "2026-12-04T21:03:10.272Z",
+            "confidence": 0.9
+          },
+          "closes": {
+            "date": "2027-02-19",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n3uou3nfvp2e",
+            "asOf": "2026-12-04T21:03:10.272Z",
+            "confidence": 0.9
+          }
+        },
+        "djs": {
+          "opens": {
+            "date": "2026-12-04",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n3us6f5cfg2m",
+            "asOf": "2026-12-04T22:02:36.992Z",
+            "confidence": 0.9
+          },
+          "closes": {
+            "date": "2027-02-19",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n3us6f5cfg2m",
+            "asOf": "2026-12-04T22:02:36.992Z",
+            "confidence": 0.9
+          }
+        },
         "volunteers": {
           "opens": {
             "date": "2026-07-01",

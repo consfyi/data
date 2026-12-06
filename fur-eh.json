@@ -43,6 +43,14 @@
             "asOf": "2026-10-30T20:00:46.563046287Z",
             "confidence": 0.95
           }
+        },
+        "volunteers": {
+          "opens": {
+            "date": "2026-12-06",
+            "source": "https://bsky.app/profile/did:plc:xekssaocuarinic2wxunlmnm/post/3n3zc7uvvkd24",
+            "asOf": "2026-12-06T17:00:25.277518257Z",
+            "confidence": 1.0
+          }
         }
       }
     },

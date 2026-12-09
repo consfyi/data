@@ -790,5 +790,14 @@
     "reason": "staff hiring post; fureh.ca/volunteer/ says volunteer applications are not open yet",
     "by": "sparkyfen",
     "at": "2026-12-09T01:16:29Z"
+  },
+  {
+    "event_id": "new-years-furry-ball-2027",
+    "category": "hotel",
+    "kind": "closes",
+    "date": "2026-12-13",
+    "reason": "Dec 13 is the pre-registration deadline (booking link comes with the badge); the post gives no hotel block cutoff",
+    "by": "sparkyfen",
+    "at": "2026-12-09T20:06:45Z"
   }
 ]

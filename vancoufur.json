@@ -63,10 +63,10 @@
             "confidence": 0.95
           },
           "closes": {
-            "date": "2026-12-14",
-            "source": "https://bsky.app/profile/did:plc:5tccqxugf2h7pocamiydvsth/post/3n2h7lvc65y2y",
-            "asOf": "2026-11-16T19:00:20.835Z",
-            "confidence": 0.9
+            "date": "2026-12-12",
+            "source": "https://bsky.app/profile/did:plc:5tccqxugf2h7pocamiydvsth/post/3n43zg4rzcc24",
+            "asOf": "2026-12-07T19:00:50.961Z",
+            "confidence": 1.0
           }
         },
         "djs": {

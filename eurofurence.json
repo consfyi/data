@@ -6,6 +6,23 @@
   },
   "events": [
     {
+      "id": "eurofurence-31",
+      "name": "Eurofurence 31",
+      "url": "https://www.eurofurence.org",
+      "startDate": "2027-08-18",
+      "endDate": "2027-08-22",
+      "venue": "CCH - Congress Center Hamburg",
+      "address": "Congresspl. 1, 20355 Hamburg, Germany",
+      "locale": "de-DE",
+      "latLng": [
+        53.5615943,
+        9.9859745
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    },
+    {
       "id": "eurofurence-30",
       "name": "Eurofurence 30",
       "url": "https://www.eurofurence.org",

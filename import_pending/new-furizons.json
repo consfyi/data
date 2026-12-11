@@ -1,0 +1,22 @@
+{
+  "name": "New Furizons",
+  "events": [
+    {
+      "id": "new-furizons-2027",
+      "name": "New Furizons 2027",
+      "url": "https://furrycons.com/event/29346/new-furizons-2027",
+      "startDate": "2027-12-10",
+      "endDate": "2027-12-12",
+      "venue": "DoubleTree by Hilton Hotel Houston - Greenway Plaza",
+      "address": "6 E Greenway Plaza, Houston, TX 77046, USA",
+      "locale": "en-US",
+      "latLng": [
+        29.7310577,
+        -95.4328439
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    }
+  ]
+}

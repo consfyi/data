@@ -6,6 +6,23 @@
   },
   "events": [
     {
+      "id": "ibercon-2027",
+      "name": "Ibercon 2027",
+      "url": "https://ibercon.org",
+      "startDate": "2027-06-17",
+      "endDate": "2027-06-20",
+      "venue": "Occidental Aranjuez",
+      "address": "Pl. de la Unesco, 2, 28300 Madrid, España",
+      "locale": "es-ES",
+      "latLng": [
+        40.057331,
+        -3.604909999999999
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    },
+    {
       "id": "ibercon-2026",
       "name": "Ibercon 2026",
       "url": "https://ibercon.org",

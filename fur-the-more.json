@@ -52,6 +52,12 @@
             "source": "https://bsky.app/profile/did:plc:ex4dpm3lgpjwjuhvfpbw3duq/post/3n35mqudjt62m",
             "asOf": "2026-11-25T16:54:18.408687Z",
             "confidence": 0.9
+          },
+          "closes": {
+            "date": "2027-01-01",
+            "source": "https://bsky.app/profile/did:plc:ex4dpm3lgpjwjuhvfpbw3duq/post/3n35mqudjt62m",
+            "asOf": "2026-11-25T16:54:18.408687Z",
+            "confidence": 1.0
           }
         }
       }

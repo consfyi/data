@@ -42,6 +42,14 @@
             "asOf": "2026-10-04T23:08:46.817Z",
             "confidence": 0.9
           }
+        },
+        "panels": {
+          "closes": {
+            "date": "2026-12-13",
+            "source": "https://bsky.app/profile/did:plc:ofijpde6vmpgf5ckztc3iiro/post/3n3wrzxcfwu2u",
+            "asOf": "2026-12-05T17:05:27.743Z",
+            "confidence": 1
+          }
         }
       }
     },

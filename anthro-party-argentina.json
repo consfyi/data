@@ -2,6 +2,23 @@
   "name": "Anthro Party Argentina!",
   "events": [
     {
+      "id": "anthro-party-argentina-2027",
+      "name": "Anthro Party Argentina! 2027",
+      "url": "https://anthropartyargentina.com",
+      "startDate": "2027-10-15",
+      "endDate": "2027-10-17",
+      "venue": "Hotel Quinto Centenario",
+      "address": "Duarte Quirós 1300, X5000ALZ Córdoba, Argentina",
+      "locale": "es-AR",
+      "latLng": [
+        -31.4131888,
+        -64.2028138
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    },
+    {
       "id": "anthro-party-argentina-2026",
       "name": "Anthro Party Argentina! 2026",
       "url": "https://anthropartyargentina.com",

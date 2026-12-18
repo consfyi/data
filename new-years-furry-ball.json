@@ -6,6 +6,23 @@
   },
   "events": [
     {
+      "id": "new-years-furry-ball-2028",
+      "name": "New Years Furry Ball 2028",
+      "url": "https://www.newyearsfurryball.com",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-31",
+      "venue": "DoubleTree by Hilton Hotel Wilmington",
+      "address": "4727 Concord Pike, Wilmington, DE 19803, USA",
+      "locale": "en-US",
+      "latLng": [
+        39.819476,
+        -75.5465117
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    },
+    {
       "id": "new-years-furry-ball-2027",
       "name": "New Years Furry Ball 2027",
       "url": "https://www.newyearsfurryball.com",

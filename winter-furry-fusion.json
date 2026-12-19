@@ -2,6 +2,29 @@
   "name": "冬兽聚",
   "events": [
     {
+      "id": "winter-furry-fusion-2026",
+      "name": "Winter Furry Fusion 2026",
+      "url": "https://www.furrychina.com/event/wff.html",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "venue": "上海夏阳湖皇冠假日酒店",
+      "address": "中国上海市青浦区 邮政编码: 201700",
+      "locale": "zh-CN",
+      "translations": {
+        "en": {
+          "venue": "Crowne Plaza Shanghai Xiayang Lake",
+          "address": "Qingpu District, China, 201700"
+        }
+      },
+      "latLng": [
+        31.153291978094536,
+        121.13352774016256
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    },
+    {
       "id": "winter-furry-fusion-2025",
       "name": "冬兽聚 2025",
       "url": "https://www.furrychina.com/event/wff.html",

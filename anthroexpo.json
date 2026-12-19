@@ -49,6 +49,22 @@
             "confidence": 0.95
           }
         },
+        "performances": {
+          "opens": {
+            "date": "2026-12-07",
+            "source": "https://bsky.app/profile/did:plc:2yyx6fpki4ibgkmljp6yjtnw/post/3n43vzugwc32x",
+            "asOf": "2026-12-07T18:00:17.000Z",
+            "confidence": 0.8
+          }
+        },
+        "djs": {
+          "opens": {
+            "date": "2026-09-26",
+            "source": "https://bsky.app/profile/did:plc:2yyx6fpki4ibgkmljp6yjtnw/post/3mwgwepxw6w2e",
+            "asOf": "2026-09-26T18:34:29.000Z",
+            "confidence": 0.8
+          }
+        },
         "volunteers": {
           "opens": {
             "date": "2026-06-03",

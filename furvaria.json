@@ -20,7 +20,17 @@
       ],
       "sources": [
         "fancons.com"
-      ]
+      ],
+      "keyDates": {
+        "registration": {
+          "opens": {
+            "date": "2026-12-21",
+            "source": "https://bsky.app/profile/did:plc:cy7rinhd32hdtthwwqa2lasq/post/3n4xojcfwqc2s",
+            "asOf": "2026-12-18T19:00:18.942Z",
+            "confidence": 0.9
+          }
+        }
+      }
     },
     {
       "id": "furvaria-2026",

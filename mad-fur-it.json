@@ -1,0 +1,23 @@
+{
+  "name": "Mad Fur It",
+  "bluesky": {
+    "did": "did:plc:xnavfv3amtivwoor72nv6tsh",
+    "handle": "madfurit.org.uk"
+  },
+  "events": [
+    {
+      "id": "mad-fur-it-2027",
+      "name": "Mad Fur It 2027",
+      "url": "https://madfurit.org.uk",
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "venue": "Fairfield Social Club",
+      "address": "6 Irk Street, Manchester M4 4JT, United Kingdom",
+      "locale": "en-GB",
+      "latLng": [
+        53.4899069,
+        -2.235184
+      ]
+    }
+  ]
+}

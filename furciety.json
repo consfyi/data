@@ -6,6 +6,20 @@
   },
   "events": [
     {
+      "id": "furciety-2027",
+      "name": "Furciety 2027",
+      "url": "https://www.furciety.de",
+      "startDate": "2027-04-28",
+      "endDate": "2027-05-02",
+      "venue": "Salvador-Allende-Haus",
+      "address": "Haardgrenzweg 77, 45739 Oer-Erkenschwick, Deutschland",
+      "locale": "de-DE",
+      "latLng": [
+        51.6577068,
+        7.241838899999999
+      ]
+    },
+    {
       "id": "furciety-2026",
       "name": "Furciety 2026",
       "url": "https://www.furciety.de",

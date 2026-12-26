@@ -35,6 +35,20 @@
             "confidence": 0.9
           }
         },
+        "dealers": {
+          "opens": {
+            "date": "2026-12-15",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n4qhcb3msq2g",
+            "asOf": "2026-12-15T22:02:28.341Z",
+            "confidence": 1
+          },
+          "closes": {
+            "date": "2027-01-20",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n4qhcb3msq2g",
+            "asOf": "2026-12-15T22:02:28.341Z",
+            "confidence": 1
+          }
+        },
         "panels": {
           "opens": {
             "date": "2026-12-04",

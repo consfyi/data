@@ -36,6 +36,12 @@
             "source": "https://bsky.app/profile/did:plc:g7b4ncbjtguyen43rp2434w5/post/3myrv5v66i32i",
             "asOf": "2026-10-26T14:02:27.379Z",
             "confidence": 1
+          },
+          "closes": {
+            "date": "2027-01-12",
+            "source": "https://bsky.app/profile/did:plc:g7b4ncbjtguyen43rp2434w5/post/3n5ekvzc73o2f",
+            "asOf": "2026-12-23T22:00:27.274Z",
+            "confidence": 0.95
           }
         },
         "dealers": {

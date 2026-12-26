@@ -34,6 +34,22 @@
             "asOf": "2026-10-11T13:47:51.095Z",
             "confidence": 1.0
           }
+        },
+        "panels": {
+          "closes": {
+            "date": "2027-03-31",
+            "source": "https://bsky.app/profile/did:plc:ulwyvthzao6goq6pqth2j5z3/post/3n4pybccz3k2w",
+            "asOf": "2026-12-15T17:33:30.109Z",
+            "confidence": 0.9
+          }
+        },
+        "djs": {
+          "opens": {
+            "date": "2026-12-15",
+            "source": "https://bsky.app/profile/did:plc:ulwyvthzao6goq6pqth2j5z3/post/3n4qneqq5dk2j",
+            "asOf": "2026-12-15T23:51:14.459Z",
+            "confidence": 0.9
+          }
         }
       }
     },

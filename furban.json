@@ -23,7 +23,17 @@
       "latLng": [
         22.3080618,
         114.1718264
-      ]
+      ],
+      "keyDates": {
+        "registration": {
+          "opens": {
+            "date": "2027-01-01",
+            "source": "https://bsky.app/profile/did:plc:tdhu2asm72omizpmxsn2ulf3/post/3n5kxicunfs2a",
+            "asOf": "2026-12-26T11:01:24.755Z",
+            "confidence": 0.9
+          }
+        }
+      }
     }
   ]
 }

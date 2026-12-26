@@ -44,10 +44,10 @@
             "confidence": 1
           },
           "closes": {
-            "date": "2026-12-17",
-            "source": "https://bsky.app/profile/did:plc:ahefwarth4puxhaykgkxxfms/post/3mykfsnd6uk2a",
-            "asOf": "2026-10-23T14:39:05.765Z",
-            "confidence": 1
+            "date": "2027-01-05",
+            "source": "https://bsky.app/profile/did:plc:ahefwarth4puxhaykgkxxfms/post/3n4scqkcobs22",
+            "asOf": "2026-12-16T15:46:18.697Z",
+            "confidence": 0.9
           }
         }
       }

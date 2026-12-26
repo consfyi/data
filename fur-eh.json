@@ -30,6 +30,20 @@
             "confidence": 0.95
           }
         },
+        "hotel": {
+          "opens": {
+            "date": "2026-12-23",
+            "source": "https://bsky.app/profile/did:plc:xekssaocuarinic2wxunlmnm/post/3n5dmqj3uce2t",
+            "asOf": "2026-12-23T13:00:28.761001828Z",
+            "confidence": 0.95
+          },
+          "closes": {
+            "date": "2027-01-03",
+            "source": "https://bsky.app/profile/did:plc:xekssaocuarinic2wxunlmnm/post/3n54bzzcgud2j",
+            "asOf": "2026-12-20T15:00:18.547125085Z",
+            "confidence": 0.9
+          }
+        },
         "dealers": {
           "opens": {
             "date": "2026-11-01",
@@ -42,6 +56,14 @@
             "source": "https://bsky.app/profile/did:plc:xekssaocuarinic2wxunlmnm/post/3mz4l2csakb22",
             "asOf": "2026-10-30T20:00:46.563046287Z",
             "confidence": 0.95
+          }
+        },
+        "volunteers": {
+          "opens": {
+            "date": "2026-12-13",
+            "source": "https://bsky.app/profile/did:plc:xekssaocuarinic2wxunlmnm/post/3n4l46q5ik62n",
+            "asOf": "2026-12-13T19:00:19.582809823Z",
+            "confidence": 0.9
           }
         }
       }

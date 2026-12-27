@@ -6,6 +6,23 @@
   },
   "events": [
     {
+      "id": "furpile-2027",
+      "name": "Furpile 2027",
+      "url": "https://furpile.pl",
+      "startDate": "2027-04-22",
+      "endDate": "2027-04-25",
+      "venue": "Metropol Hotel Katowice",
+      "address": "Bytkowska 1a, 40-147 Katowice, Polska",
+      "locale": "pl-PL",
+      "latLng": [
+        50.2901122,
+        19.0054956
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    },
+    {
       "id": "furpile-2025",
       "name": "Furpile 2025",
       "url": "https://furpile.pl",

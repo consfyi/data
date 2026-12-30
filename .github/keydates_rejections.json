@@ -835,5 +835,14 @@
     "reason": "con staff hiring post; fureh.ca/volunteering says volunteer applications are not open yet",
     "by": "sparkyfen",
     "at": "2026-12-30T03:38:27Z"
+  },
+  {
+    "event_id": "furnal-equinox-2027",
+    "category": "hotel",
+    "kind": "closes",
+    "date": "2027-01-12",
+    "reason": "Hilton overflow block cutoff; the main hotel block rate ends January 14, per the con's October 26 hotel post",
+    "by": "sparkyfen",
+    "at": "2026-12-30T03:38:47Z"
   }
 ]

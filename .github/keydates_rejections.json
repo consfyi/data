@@ -826,5 +826,14 @@
     "reason": "at-con badge pickup hours on the first day of the event; the post gives no ticket sale date",
     "by": "sparkyfen",
     "at": "2026-12-30T03:38:39Z"
+  },
+  {
+    "event_id": "fur-eh-2027",
+    "category": "volunteers",
+    "kind": "opens",
+    "date": "2026-12-27",
+    "reason": "con staff hiring post; fureh.ca/volunteering says volunteer applications are not open yet",
+    "by": "sparkyfen",
+    "at": "2026-12-30T03:38:27Z"
   }
 ]

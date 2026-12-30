@@ -817,5 +817,14 @@
     "reason": "Party Block host application deadline, not the hotel block cutoff",
     "by": "sparkyfen",
     "at": "2026-12-30T03:38:35Z"
+  },
+  {
+    "event_id": "furvester-7",
+    "category": "registration",
+    "kind": "opens",
+    "date": "2026-12-29",
+    "reason": "at-con badge pickup hours on the first day of the event; the post gives no ticket sale date",
+    "by": "sparkyfen",
+    "at": "2026-12-30T03:38:39Z"
   }
 ]

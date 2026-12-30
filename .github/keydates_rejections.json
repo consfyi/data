@@ -844,5 +844,14 @@
     "reason": "Hilton overflow block cutoff; the main hotel block rate ends January 14, per the con's October 26 hotel post",
     "by": "sparkyfen",
     "at": "2026-12-30T03:38:47Z"
+  },
+  {
+    "event_id": "anthroexpo-2027",
+    "category": "performances",
+    "kind": "opens",
+    "date": "2026-12-07",
+    "reason": "floor wars form; the dance competition form opened earlier, on 2026-12-01",
+    "by": "sparkyfen",
+    "at": "2026-12-30T03:38:51Z"
   }
 ]

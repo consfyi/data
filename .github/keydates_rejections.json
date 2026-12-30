@@ -808,5 +808,14 @@
     "reason": "Party Block host applications, not general hotel booking",
     "by": "sparkyfen",
     "at": "2026-12-30T03:38:31Z"
+  },
+  {
+    "event_id": "fur-eh-2027",
+    "category": "hotel",
+    "kind": "closes",
+    "date": "2027-01-03",
+    "reason": "Party Block host application deadline, not the hotel block cutoff",
+    "by": "sparkyfen",
+    "at": "2026-12-30T03:38:35Z"
   }
 ]

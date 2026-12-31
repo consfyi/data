@@ -2,6 +2,23 @@
   "name": "Furry Legends of Paradise",
   "events": [
     {
+      "id": "furry-legends-of-paradise-2027",
+      "name": "Furry Legends of Paradise 2027",
+      "url": "https://flop.vegas",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-31",
+      "venue": "The Ellsworth Hotel, an Ascend Collection Hotel",
+      "address": "710 U.S. Route 66, Williams, AZ 86046, USA",
+      "locale": "en-US",
+      "latLng": [
+        35.2489891,
+        -112.1940188
+      ],
+      "sources": [
+        "fancons.com"
+      ]
+    },
+    {
       "id": "furry-legends-of-paradise-2026",
       "name": "Furry Legends of Paradise 2026",
       "url": "https://flop.vegas",

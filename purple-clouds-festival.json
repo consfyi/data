@@ -21,7 +21,17 @@
       "sources": [
         "https://www.purple-clouds.de/assets/json/events.json",
         "https://barq.app/e/vElFaBf"
-      ]
+      ],
+      "keyDates": {
+        "registration": {
+          "opens": {
+            "date": "2027-01-03",
+            "source": "https://bsky.app/profile/did:plc:xj4h7gjqq6xrxryybx22dvkx/post/3n5gqf4oh5s2c",
+            "asOf": "2026-12-24T18:43:42.459Z",
+            "confidence": 1.0
+          }
+        }
+      }
     },
     {
       "id": "purple-clouds-festival-2026",

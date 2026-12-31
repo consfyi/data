@@ -35,6 +35,20 @@
             "confidence": 0.9
           }
         },
+        "dealers": {
+          "opens": {
+            "date": "2026-12-15",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n4qhcb3msq2g",
+            "asOf": "2026-12-15T22:02:28.341Z",
+            "confidence": 0.95
+          },
+          "closes": {
+            "date": "2027-01-20",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n4qhcb3msq2g",
+            "asOf": "2026-12-15T22:02:28.341Z",
+            "confidence": 0.95
+          }
+        },
         "panels": {
           "opens": {
             "date": "2026-12-04",
@@ -47,6 +61,14 @@
             "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n3uou3nfvp2e",
             "asOf": "2026-12-04T21:03:10.272Z",
             "confidence": 0.9
+          }
+        },
+        "performances": {
+          "closes": {
+            "date": "2027-02-19",
+            "source": "https://bsky.app/profile/did:plc:clgiak22ikoxswjcxn6prgw7/post/3n5wbjy4csu25",
+            "asOf": "2026-12-30T23:00:34.936Z",
+            "confidence": 0.95
           }
         },
         "djs": {

@@ -17,7 +17,31 @@
       "latLng": [
         48.18527049999999,
         16.3833476
-      ]
+      ],
+      "keyDates": {
+        "registration": {
+          "opens": {
+            "date": "2026-12-05",
+            "source": "https://bsky.app/profile/did:plc:iszkvg44gkgt5pf2cxxfqu2x/post/3n3wyitww6k2a",
+            "asOf": "2026-12-05T19:01:10.007Z",
+            "confidence": 0.95
+          }
+        },
+        "dealers": {
+          "opens": {
+            "date": "2026-11-05",
+            "source": "https://bsky.app/profile/did:plc:iszkvg44gkgt5pf2cxxfqu2x/post/3mzlpybbdnb2w",
+            "asOf": "2026-11-05T20:39:03.189Z",
+            "confidence": 0.9
+          },
+          "closes": {
+            "date": "2026-11-21",
+            "source": "https://bsky.app/profile/did:plc:iszkvg44gkgt5pf2cxxfqu2x/post/3mzlpybbdnb2w",
+            "asOf": "2026-11-05T20:39:03.189Z",
+            "confidence": 0.9
+          }
+        }
+      }
     },
     {
       "id": "awoostria-2026",
